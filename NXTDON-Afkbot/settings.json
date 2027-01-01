@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "https://github.com/badal1008/AFK-Aternos-Bot1",
+    "ip": "highsmp.mcsh.gg",
     "port": 25565,
     "version": "",
     "try-creative": false
