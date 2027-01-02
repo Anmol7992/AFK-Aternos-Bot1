@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "highsmp.mcsh.gg",
-    "port": 25565,
+    "ip": "Highsmp67.aternos.me",
+    "port": 32200,
     "version": "1.21",
     "try-creative": false
   },
